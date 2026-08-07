@@ -1,0 +1,7 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "pnpm": true,
+        "./.bb-env-setup.sh": true,
+        "whoami": true
+    }
+}
