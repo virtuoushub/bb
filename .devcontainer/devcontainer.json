@@ -1,8 +1,4 @@
 {
 	"image": "mcr.microsoft.com/devcontainers/universal:2",
-	"mounts": [
-		"source=bb-pnpm-store,target=/workspaces/.pnpm-store,type=volume",
-		"source=bb-turbo-cache,target=/workspaces/bb/.turbo/cache,type=volume"
-	],
-	"postCreateCommand": "./.bb-env-setup.sh"
+	"postCreateCommand": "pnpm config set store-dir /workspaces/.pnpm-store && ./.bb-env-setup.sh"
 }
